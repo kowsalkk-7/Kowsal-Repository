@@ -1,0 +1,162 @@
+/* General Reset */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f7f8fc;
+  color: #222;
+}
+
+/* Container */
+.blog-container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+/* Heading */
+.blog-heading {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  color: #4a00e0;
+}
+
+/* Grid Layout */
+.blog-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+/* Card */
+.blog-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: #fff;
+  padding: 24px;
+  border-radius: 16px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease;
+}
+
+.blog-card:hover {
+  transform: translateY(-6px);
+}
+
+.blog-title {
+  font-size: 1.25rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.blog-summary {
+  flex-grow: 1;
+  font-size: 0.95rem;
+  color: #555;
+  margin-bottom: 16px;
+  line-height: 1.6;
+}
+
+/* Buttons */
+.blog-btn {
+  align-self: flex-start;
+  padding: 10px 16px;
+  text-decoration: none;
+  background: linear-gradient(90deg, #4a00e0, #8e2de2);
+  color: white;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.blog-btn:hover {
+  background: linear-gradient(90deg, #8e2de2, #4a00e0);
+}
+
+.blog-btn.outline {
+  background: transparent;
+  color: #4a00e0;
+  border: 2px solid #4a00e0;
+}
+
+.blog-btn.outline:hover {
+  background: #4a00e0;
+  color: white;
+}
+
+/* Post Detail */
+.post-container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.post-hero {
+  background: linear-gradient(to right, #007bff, #6610f2);
+  color: white;
+  padding: 40px 20px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.post-title {
+  animation: fadeInUp 0.6s ease both;
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.post-summary {
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
+
+.post-content {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #333;
+  padding: 10px 0 30px;
+}
+
+.post-paragraph {
+  margin-bottom: 20px;
+  font-size: 1.05rem;
+  color: #444;
+  line-height: 1.75;
+  text-align: justify;
+}
+
+.back-link {
+  margin-top: 40px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #4a00e0;
+  font-weight: bold;
+}
+
+.back-link:hover {
+  color: #6610f2;
+}
+
+/* Not Found */
+.not-found {
+  text-align: center;
+  margin-top: 50px;
+  color: #dc3545;
+  font-size: 1.4rem;
+}
+
+/* Subtle animation */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

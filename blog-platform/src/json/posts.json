@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "title": "React Router Deep Dive",
+    "summary": "Master routing with dynamic paths, nested routes, and lazy loading.",
+    "content": "React Router v6 offers a robust set of features for managing navigation in modern React applications. It simplifies route definitions and provides nested routes, allowing developers to build layouts that are more intuitive and modular.\n\nOne of the standout features in v6 is the introduction of layout routes. This enables shared components like headers, sidebars, or footers across different pages without repeating code.\n\nAdditionally, with the `lazy()` and `Suspense` combination, developers can now implement code-splitting for their routes, enhancing app performance by loading only what's necessary."
+  },
+  {
+    "id": 2,
+    "title": "JSX Tips You Didn't Know",
+    "summary": "Level up your JSX knowledge with these lesser-known tricks.",
+    "content": "JSX allows you to write HTML-like syntax within JavaScript, but there's more to it than meets the eye. Did you know you can use JavaScript expressions directly inside JSX? This lets you build highly dynamic interfaces with minimal code.\n\nFragments, denoted by `<>...</>`, help in grouping multiple elements without adding extra nodes to the DOM. You can also conditionally render elements using short-circuit evaluations, like `{isLoggedIn && <LogoutButton />}`.\n\nFinally, combining template literals and object destructuring with JSX gives you the power to manage styles, props, and rendering logic elegantly."
+  },
+  {
+    "id": 3,
+    "title": "Top 5 React Interview Questions",
+    "summary": "Be ready for your next frontend role.",
+    "content": "Preparing for a React interview? Here are five essential questions you should know:\n\n1. What is the difference between a controlled and uncontrolled component?\nA controlled component is tied to the state of the component, while uncontrolled components use refs and manage their own state.\n\n2. How does the virtual DOM improve performance?\nReact compares the virtual DOM to the previous version and updates only the changed elements in the real DOM, reducing expensive operations.\n\n3. What are hooks in React?\nHooks like `useState`, `useEffect`, and `useMemo` allow functional components to manage state and side effects without class components.\n\n4. How can you optimize performance in React apps?\nTechniques include memoization, lazy loading, and using `React.memo()` and `useCallback()` appropriately.\n\n5. What is the Context API?\nIt helps you share state across components without prop drilling, making global state management simpler."
+  },
+  {
+    "id": 4,
+    "title": "Understanding React useEffect",
+    "summary": "Grasp how side effects work in React and avoid common pitfalls.",
+    "content": "The `useEffect` hook in React allows you to perform side effects in function components. It's the go-to tool for data fetching, subscriptions, and DOM manipulation.\n\nBy default, useEffect runs after every render, but you can control this behavior by passing a dependency array. If you pass an empty array, the effect runs only once on mount — similar to `componentDidMount`.\n\nAvoid placing non-deterministic values like functions or objects in the dependency array unless memoized. This prevents unnecessary re-renders and API calls."
+  },
+  {
+    "id": 5,
+    "title": "React State Management: useState vs useReducer",
+    "summary": "When to use useState, and when useReducer is the better choice.",
+    "content": "`useState` is perfect for simple state like toggles, form inputs, or counters. It's lightweight and easy to use.\n\nHowever, when state becomes complex — involving multiple related values or state transitions — `useReducer` offers better structure. It mimics Redux in spirit and is ideal for managing logic-heavy components.\n\nUse `useReducer` when you find yourself using multiple `useState` calls that depend on one another or share update logic."
+  },
+  {
+    "id": 6,
+    "title": "Conditional Rendering in React",
+    "summary": "Explore multiple ways to render elements based on conditions.",
+    "content": "React offers multiple techniques for conditional rendering. You can use JavaScript operators like `if`, ternary (`? :`), or logical AND (`&&`) within your JSX.\n\nFor example: `{isLoggedIn ? <Dashboard /> : <Login />}` displays different components based on a boolean value.\n\nYou can also extract conditionals into separate functions or use custom components to keep JSX clean and declarative."
+  },
+  {
+    "id": 7,
+    "title": "Handling Forms in React",
+    "summary": "Controlled vs uncontrolled forms and best practices.",
+    "content": "Controlled components are the recommended way to handle forms in React. You manage input values via `useState` and handle events with `onChange`.\n\nUncontrolled components use `ref` to directly access the DOM. While simpler in some cases, they lack the fine-grained control offered by state.\n\nFor complex forms, consider using libraries like Formik or React Hook Form which streamline validation, state, and submission handling."
+  },
+  {
+    "id": 8,
+    "title": "Optimizing React Performance",
+    "summary": "Reduce unnecessary renders and improve app responsiveness.",
+    "content": "Use tools like `React.memo` to prevent re-renders of pure components. Memoization hooks like `useMemo` and `useCallback` can help optimize expensive computations or stable function references.\n\nAvoid creating new objects/functions inside render unless needed. Use dynamic import and code-splitting to reduce bundle size.\n\nUse the React DevTools Profiler tab to measure component render time and spot bottlenecks."
+  },
+  {
+    "id": 9,
+    "title": "React Context API in Depth",
+    "summary": "Avoid prop drilling and manage global state efficiently.",
+    "content": "The Context API is a built-in feature for passing state and functions deeply without prop drilling. You create a context with `React.createContext`, then wrap components in a `Provider`.\n\nConsumers can use `useContext(MyContext)` to access the shared values. This is ideal for themes, auth state, or user settings.\n\nAvoid overusing context for high-frequency updates; for large apps, consider combining it with `useReducer` or using Redux."
+  },
+  {
+    "id": 10,
+    "title": "Building a Custom Hook",
+    "summary": "Reuse stateful logic across multiple components.",
+    "content": "Custom hooks are just functions that use other hooks. For example, you can build a `useLocalStorage` hook that stores and retrieves state from the browser’s local storage.\n\nThis promotes cleaner code, better separation of concerns, and reuse across multiple components.\n\nPrefix your custom hook with `use` so React enforces hook rules, and document what state or side effects it manages for other developers."
+  }
+]
