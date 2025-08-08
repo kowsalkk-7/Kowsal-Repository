@@ -1,0 +1,158 @@
+.container {
+  font-family: 'Noto Sans';
+}
+
+.signin-heading {
+  font-style: normal;
+  font-size: 32px;
+  letter-spacing: 0;
+}
+
+.new-user {
+  font-style: normal;
+  font-size: 14px;
+  letter-spacing: 0;
+}
+
+.input-field {
+  width: 280px;
+  height: 48px;
+  max-width: 100%;
+  /* ✅ shrink on small screens */
+}
+
+.custom-checkbox .form-check {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.custom-checkbox .form-check-input {
+  width: 32px;
+  height: 32px;
+  border: 2px solid #000;
+  background-color: #F2F2F2;
+}
+
+.custom-checkbox .form-check-label {
+  font-size: 14px;
+  letter-spacing: 0;
+}
+
+/* HR line style */
+.separator-line {
+  border: 1px solid #CFCFCF;
+  opacity: 1;
+}
+
+.separator-text {
+  font-family: 'Noto Sans', sans-serif;
+  font-weight: 700;
+  font-size: 13px;
+  line-height: 19px;
+  letter-spacing: 0.03em;
+  text-align: center;
+}
+
+.form-control {
+  border-radius: 0;
+  border: 1px solid #000;
+  padding: 12px;
+  font-size: 14px;
+}
+
+.form-check-input {
+  width: 16px;
+  height: 16px;
+  margin-right: 10px;
+}
+
+.btn-dark {
+  background-color: #333;
+  border: none;
+  padding: 10px;
+  font-weight: 500;
+}
+
+.social-icon {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  border: 1px solid #333;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.social-icon:hover {
+  background-color: #333;
+  color: #fff;
+}
+
+/* ✅ Responsive Breakpoints */
+@media (max-width: 992px) {
+  .input-field {
+    width: 100% !important;
+  }
+
+  .container {
+    padding: 1rem;
+  }
+
+  .col-md-6[style] {
+    padding: 3rem !important;
+  }
+
+  .social-icon {
+    width: 40px;
+    height: 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .signin-heading {
+    font-size: 26px;
+  }
+
+  .new-user {
+    font-size: 13px;
+  }
+
+  .custom-checkbox .form-check-input {
+    width: 24px;
+    height: 24px;
+  }
+
+  .w-75 {
+    width: 95% !important;
+  }
+
+  .col-md-6[style] {
+    padding: 2rem !important;
+  }
+}
+
+@media (max-width: 576px) {
+  .signin-heading {
+    font-size: 22px;
+  }
+
+  .new-user {
+    font-size: 12px;
+  }
+
+  .social-icon {
+    width: 36px;
+    height: 36px;
+  }
+
+  .custom-checkbox .form-check-label {
+    font-size: 12px;
+  }
+
+  .col-md-6[style] {
+    padding: 1.5rem !important;
+  }
+}

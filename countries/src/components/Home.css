@@ -1,0 +1,195 @@
+.filter-buttons .filter-btn {
+  color: #666;
+  font-weight: 500;
+  font-size: 24px;
+  padding: 0 12px;
+  text-decoration: none;
+}
+
+.filter-buttons .filter-btn.active,
+.filter-buttons .filter-btn:hover {
+  color: #000;
+  border-bottom: 2px solid #000;
+}
+
+.line {
+  height: 2px;
+  background-color: #3a3a3a;
+  max-width: 200px;
+}
+
+.welcome-text {
+  color: #3a3a3a;
+  font-size: 32px;
+  font-family: 'Noto Sans', sans-serif;
+}
+
+.bottom-line {
+  height: 2px;
+  background-color: #3a3a3a;
+  margin: 0 auto;
+  max-width: 80%;
+}
+
+.custom-arrow {
+  font-size: 1.2rem;
+  cursor: pointer;
+  color: #222;
+}
+
+.custom-dots .dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: white;
+  transition: all 0.3s ease-in-out;
+}
+
+.custom-dots .dot.active {
+  background: #1a1a1a;
+}
+
+
+.footer-section .social-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 48px;
+  width: 48px;
+  border: 2px solid #333;
+  border-radius: 50%;
+  font-size: 20px;
+  color: #333;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.footer-section .social-icon:hover {
+  background-color: #333;
+  color: white;
+}
+
+.welcome-line {
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.line {
+  border-top: 4px solid #333;
+  height: 1px;
+}
+
+.left-line {
+  margin-right: 10px;
+  margin-bottom: 10px;
+  max-width: none;
+}
+
+.right-line {
+  margin-left: 10px;
+  margin-top: 20px;
+  max-width: none;
+
+}
+
+
+.welcome-text {
+  font-size: 45px;
+  font-weight: bold;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+/* Keep your old styles, only added responsive tweaks */
+
+/* Carousel & Right Image Responsive */
+.carousel-wrapper {
+  height: 498px;
+  overflow: hidden;
+}
+
+.carousel-image {
+  height: 498px;
+  object-fit: cover;
+}
+
+.right-image-wrapper {
+  height: 498px;
+  overflow: hidden;
+}
+
+.right-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Flags */
+.flag-wrapper {
+  width: 130px;
+  height: 96px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: auto;
+}
+
+.flag-wrapper img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+/* Card Shadow */
+.card-shadow {
+  box-shadow: 8px 8px 12px #b0b0b0;
+}
+
+/* Carousel Controls */
+.custom-carousel-controls {
+  position: absolute;
+  bottom: 20px;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+}
+
+.custom-arrow {
+  cursor: pointer;
+}
+
+.custom-dots {
+  display: flex;
+  gap: 8px;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: gray;
+  cursor: pointer;
+}
+
+.dot.active {
+  background: black;
+}
+
+/* Responsive Tweaks */
+@media (max-width: 768px) {
+
+  .carousel-wrapper,
+  .carousel-image,
+  .right-image-wrapper,
+  .right-image {
+    height: auto;
+  }
+
+  .carousel-wrapper {
+    margin-bottom: 1rem;
+  }
+}
